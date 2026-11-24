@@ -294,10 +294,9 @@ overflow at 375px on any page. Lighthouse accessibility 100 on all six pages
 (mobile + desktop).
 
 ## Stopped Here
-2026-11-19: PRs #1–#29 merged (v0.2.0 is live at
-https://ogc-website.netlify.app, still noindex; later merges, including the
-go-live placeholder warning (#27) and Bonnie as women's ministry leader (#28),
-publish nothing until Chris runs `npm run release`). The review system is set aside
+2026-11-19: PRs #1–#30 merged; Chris released v0.3.0 (his first
+`npm run release`), live at https://ogc-website.netlify.app, still noindex.
+Later merges publish nothing until the next release. The review system is set aside
 (branch `feat/review-layer-integration`; see "Review system"); focus is on
 finishing the website, with reviews handled manually.
 Every change: branch → PR → Netlify preview + PR checks → Claude review →
