@@ -199,6 +199,9 @@ plain-language summary marked for elder review).
       v0.2.0 released 2026-11-13 (c4c90f1, everything since v0.1.0: PRs
       #1–#16). Netlify's production deploy built c4c90f1 ("release: v0.2.0")
       and is live at https://ogc-website.netlify.app (still noindex).
+- [x] v0.3.0 released 2026-11-19 by Chris (a0fb9a9, PRs #17–#29). Netlify's
+      production deploy built a0fb9a9 and is ready; the new pages and the
+      Women page change load on the live site, which still sends noindex.
 
 ## SEO and discoverability (2026-11-13, branch `seo-discoverability`)
 Chris's 5-phase brief. Phase 1 inventory approved. See docs/seo-audit.md
@@ -294,9 +297,9 @@ overflow at 375px on any page. Lighthouse accessibility 100 on all six pages
 (mobile + desktop).
 
 ## Stopped Here
-2026-11-19: PRs #1–#30 merged; Chris released v0.3.0 (his first
-`npm run release`), live at https://ogc-website.netlify.app, still noindex.
-Later merges publish nothing until the next release. The review system is set aside
+2026-11-24: v0.3.0 (PRs up to #29) is live at
+https://ogc-website.netlify.app, still noindex. #30 and later merges publish
+nothing until the next release. The review system is set aside
 (branch `feat/review-layer-integration`; see "Review system"); focus is on
 finishing the website, with reviews handled manually.
 Every change: branch → PR → Netlify preview + PR checks → Claude review →
