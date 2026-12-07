@@ -10,6 +10,8 @@ section into the new version.
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-12-07
+
 ### Changed
 
 - The church's new logo (the bell with a cross, in slate, plum and
@@ -122,7 +124,8 @@ section into the new version.
 - Release tooling: `npm run release`, and production deploys that build the
   newest release tag instead of `main`'s latest commit.
 
-[unreleased]: https://github.com/chowie/ogc-website/compare/v0.3.0...HEAD
+[unreleased]: https://github.com/chowie/ogc-website/compare/v0.4.0...HEAD
+[0.4.0]: https://github.com/chowie/ogc-website/compare/v0.3.0...v0.4.0
 [0.3.0]: https://github.com/chowie/ogc-website/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/chowie/ogc-website/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/chowie/ogc-website/releases/tag/v0.1.0
