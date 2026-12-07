@@ -280,9 +280,11 @@ finishing the website. Don't start these until Chris brings them back.
 - [ ] **Review system:** see "Review system" above (branch
       `feat/review-layer-integration`).
 
-## Logo + palette: A1 (2026-12-07, branch `feat/a1-logo`)
-Chris picked round 3 **A1** (wide bell, three slate blocks, terracotta lower
-right, white cross). Leadership approved replacing coral with terracotta.
+## Logo + palette: P3 (2026-12-07, branch `feat/a1-logo`)
+Chris picked **P3** (round 5: A1 with plum on the diagonal: slate top left,
+plum top right and lower left, terracotta lower right, white cross). He
+first said A1, then corrected to P3 after looking at the images again; PR #32
+was built with A1 and switched to P3 in its third commit. Leadership approved replacing coral with terracotta.
 Scope: the whole site plus the asset files.
 - [x] Asset files in `public/brand/` (lockup + mark: colour, on-dark,
       one-colour slate, reversed white; SVG + PNG) with a README
@@ -301,7 +303,7 @@ Scope: the whole site plus the asset files.
 - Generator scripts and all concept rounds backed up outside /tmp to
   `~/Documents/projects/voneida/ogc-logo-source/` (not in the repo).
 - Print kit for Aaron Lonsway (t-shirt tests): `ogc-logo-source/share/
-  ogc-logo-A1-print-kit.zip` (SVG + vector PDF + PNG, README with colours).
+  ogc-logo-P3-print-kit.zip` (SVG + vector PDF + PNG, README with colours).
   Chris sends it.
 - Found, not fixed (pre-existing on live): on /contact the Send Message
   button overlaps the "Office Hours" heading below it. Separate PR.
@@ -337,8 +339,8 @@ Content needing confirmation goes on the content review list ("Content
 review" list above), in the same PR as the content.
 Chris's open decisions: the Home and Our Beliefs descriptions (separate
 step), the held-back blog posts and `/blog-feed.xml`, Give page missionary
-blurbs vs the verbatim Missions page. Logo decided 2026-12-07: A1 + terracotta
-palette (see "Logo + palette: A1").
+blurbs vs the verbatim Missions page. Logo decided 2026-12-07: P3 + terracotta
+palette (see "Logo + palette: P3").
 Later phases (TBD, don't start): the Plan Your Visit mode and the review
 system. Other candidates: real content from the `needs:` lists (see
 /content-status). Still open from the content rewrite: pastor tenure, the

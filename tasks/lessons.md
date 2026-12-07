@@ -33,3 +33,10 @@ Quoting the Operating Procedures word for word kept "To BEcome", and Chris
 flagged it as a typo. Rule: for adopted church text, keep the wording but fix
 plain typos and odd capitalization, and list each fix in the PR body. The one
 exception is the statement of faith: change it only with elder approval.
+
+## Show the pick back before building on it (2026-12-07)
+Chris said "P1", then "A1", and I built the whole site change on A1. After
+looking at the images again he wanted P3 (A1 with plum on the diagonal).
+Codes on a review sheet are easy to misread. **Rule:** when a visual choice
+is named only by its code, show that option's image in the reply ("This
+one?") before building on it.

@@ -16,7 +16,7 @@
 //   location"). Weekly Sunday services are not marked up as events (Google:
 //   "Don't mark business hours as events").
 // - No FAQPage: Google stopped showing FAQ rich results on May 7, 2026.
-// - Logo: the A1 bell mark (public/brand/), square and over Google's 112 px
+// - Logo: the bell mark (public/brand/), square and over Google's 112 px
 //   minimum, in its light-background colours (structured-data/organization:
 //   it "should look as intended on a purely white background").
 // - No geo yet: the church hasn't supplied it, and none is guessed.
