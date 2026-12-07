@@ -42,7 +42,7 @@ kept on Chris's machine in `~/Documents/projects/voneida/ogc-logo-source/`
 |---|---|---|
 | `--slate` | `#3f4359` | The bell, header, dark sections |
 | `--terracotta` | `#de7356` | Accent fills on light backgrounds; text on it is `--ink` (5.27:1) |
-| `--terracotta-on-dark` | `#f0957a` | Accent fills on slate, as in the logo (4.30:1 on slate). Applied automatically to the header, footer, hero and `.section--slate` |
+| `--terracotta-on-dark` | `#f0957a` | Accent fills on slate, as in the logo (4.30:1 on slate). Applied automatically to the header, footer, home hero, inner-page header band (`.page-head`) and `.section--slate` |
 | `--terracotta-ink` | `#a94b32` | Accent text and links on light backgrounds (5.62:1 on white) |
 | `--terracotta-light` | `#f2a088` | Accent text and links on dark backgrounds (4.71:1 on slate) |
 | `--plum` | `#6a4e77` | Secondary brand colour |

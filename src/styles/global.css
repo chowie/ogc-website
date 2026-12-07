@@ -84,7 +84,7 @@ p { margin: 0 0 var(--space-s); }
 .section--slate { background: var(--slate); color: #fff; }
 .section--slate a { color: var(--terracotta-light); }
 /* On slate, terracotta fills use the lighter tone, as the logo does. */
-.section--slate, .site-header, .site-footer, .hero { --terracotta: var(--terracotta-on-dark); }
+.section--slate, .site-header, .site-footer, .hero, .page-head { --terracotta: var(--terracotta-on-dark); }
 
 .eyebrow {
   font-family: var(--font-display);
