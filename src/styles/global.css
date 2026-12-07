@@ -1,11 +1,15 @@
-/* Design tokens. Mood: deep slate + plum, warm coral accent, wide bold caps. */
+/* Design tokens. Mood: deep slate + plum, warm terracotta accent (the A1 logo), wide bold caps. */
 :root {
   --slate: #3f4359;
   --slate-dark: #2e3142;
   --plum: #6a4e77;
-  --coral: #ff6a48;        /* backgrounds/decoration only; pair with --ink text */
-  --coral-ink: #b83e25;    /* coral text/links on light backgrounds */
-  --coral-light: #ffb39f;  /* coral text/links on dark backgrounds */
+  /* Terracotta: the accent block in the A1 logo (approved 2026-12-07; it
+     replaced coral #ff6a48). Contrast: --terracotta 3.14:1 on white and
+     5.27:1 under --ink text; --terracotta-on-dark 4.30:1 on slate. */
+  --terracotta: #de7356;          /* fills on light backgrounds; pair with --ink text */
+  --terracotta-on-dark: #f0957a;  /* fills on slate (header, dark sections), as in the logo */
+  --terracotta-ink: #a94b32;      /* text/links on light backgrounds (5.62:1 on white) */
+  --terracotta-light: #f2a088;    /* text/links on dark backgrounds (4.71:1 on slate) */
   --mist: #eaeaea;
   --paper: #fafafa;
   --ink: #1c1e2b;
@@ -49,9 +53,9 @@ img, iframe { max-width: 100%; display: block; }
 img { height: auto; }
 .prose img { margin-block: var(--space-m) var(--space-xs); }
 .prose p:has(> img) + p > em:only-child { color: var(--muted); font-size: var(--step--1); }
-a { color: var(--coral-ink); text-underline-offset: 0.2em; }
+a { color: var(--terracotta-ink); text-underline-offset: 0.2em; }
 a:hover { text-decoration-thickness: 2px; }
-:focus-visible { outline: 3px solid var(--coral); outline-offset: 3px; }
+:focus-visible { outline: 3px solid var(--terracotta); outline-offset: 3px; }
 
 h1, h2, h3 {
   font-family: var(--font-display);
@@ -69,7 +73,7 @@ p { margin: 0 0 var(--space-s); }
 
 .skip-link {
   position: absolute; left: -999px; top: 0;
-  background: var(--coral); color: var(--ink); padding: var(--space-xs) var(--space-s);
+  background: var(--terracotta); color: var(--ink); padding: var(--space-xs) var(--space-s);
   z-index: 100; font-weight: 700;
 }
 .skip-link:focus { left: var(--space-s); top: var(--space-s); }
@@ -78,7 +82,9 @@ p { margin: 0 0 var(--space-s); }
 .section { padding-block: var(--space-xl); }
 .section--mist { background: var(--mist); }
 .section--slate { background: var(--slate); color: #fff; }
-.section--slate a { color: var(--coral-light); }
+.section--slate a { color: var(--terracotta-light); }
+/* On slate, terracotta fills use the lighter tone, as the logo does. */
+.section--slate, .site-header, .site-footer, .hero { --terracotta: var(--terracotta-on-dark); }
 
 .eyebrow {
   font-family: var(--font-display);
@@ -116,7 +122,7 @@ p { margin: 0 0 var(--space-s); }
 }
 .btn:hover { transform: translate(3px, 3px); box-shadow: 3px 3px 0 currentColor; }
 .btn--light { color: #fff; }
-.btn--solid { background: var(--coral); color: var(--ink); border-color: var(--ink); box-shadow: 6px 6px 0 var(--ink); }
+.btn--solid { background: var(--terracotta); color: var(--ink); border-color: var(--ink); box-shadow: 6px 6px 0 var(--ink); }
 .btn--solid:hover { box-shadow: 3px 3px 0 var(--ink); }
 .section--slate .btn--light, .hero .btn--light { color: #fff; }
 @media (prefers-reduced-motion: reduce) { .btn { transition: none; } }
@@ -142,13 +148,13 @@ p { margin: 0 0 var(--space-s); }
   font: inherit; color: var(--ink); background: #fff;
   border: 2px solid var(--slate); border-radius: 0; padding: 0.7em 0.8em; width: 100%;
 }
-.field input:focus, .field textarea:focus, .field select:focus { outline: 3px solid var(--coral); outline-offset: 0; }
+.field input:focus, .field textarea:focus, .field select:focus { outline: 3px solid var(--terracotta); outline-offset: 0; }
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 
 blockquote {
   margin: 0 0 var(--space-m);
   padding-left: var(--space-m);
-  border-left: 4px solid var(--coral);
+  border-left: 4px solid var(--terracotta);
   font-size: var(--step-1);
   font-style: italic;
   color: var(--slate);
@@ -207,5 +213,5 @@ blockquote {
 .subnav { font-size: 0.95rem; border-left: 3px solid var(--mist); }
 .subnav p { font-size: var(--step--1); font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; color: var(--muted); margin: 0 0 var(--space-xs) var(--space-s); }
 .subnav a { display: block; padding: 0.35rem var(--space-s); color: var(--ink); text-decoration: none; }
-.subnav a:hover { color: var(--coral-ink); }
-.subnav a[aria-current] { color: var(--coral-ink); font-weight: 700; box-shadow: -3px 0 0 var(--coral); }
+.subnav a:hover { color: var(--terracotta-ink); }
+.subnav a[aria-current] { color: var(--terracotta-ink); font-weight: 700; box-shadow: -3px 0 0 var(--terracotta); }

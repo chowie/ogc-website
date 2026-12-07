@@ -16,7 +16,10 @@
 //   location"). Weekly Sunday services are not marked up as events (Google:
 //   "Don't mark business hours as events").
 // - No FAQPage: Google stopped showing FAQ rich results on May 7, 2026.
-// - No geo or logo yet: the church hasn't supplied them, and none are guessed.
+// - Logo: the A1 bell mark (public/brand/), square and over Google's 112 px
+//   minimum, in its light-background colours (structured-data/organization:
+//   it "should look as intended on a purely white background").
+// - No geo yet: the church hasn't supplied it, and none is guessed.
 import { localIso } from './time.ts';
 
 type Json = Record<string, unknown>;
@@ -50,7 +53,10 @@ export function postalAddress(a: SiteFacts['address']): Json {
 
 const churchId = (siteUrl: string) => new URL('/#church', siteUrl).href;
 
-/** The church: name, address, phone, email and social profiles. */
+/** The logo file, under public/. */
+export const LOGO_PATH = '/brand/ogc-mark.png';
+
+/** The church: name, logo, address, phone, email and social profiles. */
 export function churchJsonLd(site: SiteFacts, siteUrl: string, image?: string): Json {
   return {
     '@context': CONTEXT,
@@ -58,6 +64,7 @@ export function churchJsonLd(site: SiteFacts, siteUrl: string, image?: string): 
     '@id': churchId(siteUrl),
     name: site.name,
     url: new URL('/', siteUrl).href,
+    logo: new URL(LOGO_PATH, siteUrl).href,
     ...(image && { image }),
     address: postalAddress(site.address),
     ...(site.phone && { telephone: e164ish(site.phone) }),

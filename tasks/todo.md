@@ -280,6 +280,32 @@ finishing the website. Don't start these until Chris brings them back.
 - [ ] **Review system:** see "Review system" above (branch
       `feat/review-layer-integration`).
 
+## Logo + palette: A1 (2026-12-07, branch `feat/a1-logo`)
+Chris picked round 3 **A1** (wide bell, three slate blocks, terracotta lower
+right, white cross). Leadership approved replacing coral with terracotta.
+Scope: the whole site plus the asset files.
+- [x] Asset files in `public/brand/` (lockup + mark: colour, on-dark,
+      one-colour slate, reversed white; SVG + PNG) with a README
+- [x] Favicon set: `favicon.svg`, `favicon.ico` (16/32/48),
+      `apple-touch-icon.png` (180, full-bleed slate), `theme-color`
+- [x] Header and footer: the on-dark lockup replaces the text wordmark
+- [x] Palette: `--coral*` tokens renamed `--terracotta*`, values from round 3
+      (`#de7356` fill, `#f0957a` fill on dark, `#a94b32` text, `#f2a088` text
+      on dark); all contrast pairs re-checked
+- [x] JSON-LD `logo` on the Church node (the "no logo yet" note goes)
+- [x] README, CHANGELOG, screenshots re-shot
+- [ ] `npm run verify`, PR, preview, code review
+- Header: the lockup is 2.5rem tall on desktop, and the menu gaps shrank
+  (1rem to 0.75rem; 1.5rem to 1rem before Give) so logo + menu + button fit
+  the 72rem container (it overran by ~33px otherwise).
+- Generator scripts and all concept rounds backed up outside /tmp to
+  `~/Documents/projects/voneida/ogc-logo-source/` (not in the repo).
+- Print kit for Aaron Lonsway (t-shirt tests): `ogc-logo-source/share/
+  ogc-logo-A1-print-kit.zip` (SVG + vector PDF + PNG, README with colours).
+  Chris sends it.
+- Found, not fixed (pre-existing on live): on /contact the Send Message
+  button overlaps the "Office Hours" heading below it. Separate PR.
+
 ## Review
 ### Phase 1 (2026-10-28)
 Verified: `astro check` 0 errors; team sorts by displayOrder (missing → last);
@@ -311,9 +337,8 @@ Content needing confirmation goes on the content review list ("Content
 review" list above), in the same PR as the content.
 Chris's open decisions: the Home and Our Beliefs descriptions (separate
 step), the held-back blog posts and `/blog-feed.xml`, Give page missionary
-blurbs vs the verbatim Missions page, and the logo (artifact
-https://claude.ai/artifact/11Wg1B8iijCzXci8gHmocH: round 5 asks him to pick
-plum pair P1, P2 or P3 for A1).
+blurbs vs the verbatim Missions page. Logo decided 2026-12-07: A1 + terracotta
+palette (see "Logo + palette: A1").
 Later phases (TBD, don't start): the Plan Your Visit mode and the review
 system. Other candidates: real content from the `needs:` lists (see
 /content-status). Still open from the content rewrite: pastor tenure, the

@@ -12,7 +12,7 @@ export interface NavLink {
 
 export interface NavItem extends NavLink {
   children: NavLink[];
-  /** Shown as the coral call-to-action button. */
+  /** Shown as the terracotta call-to-action button. */
   cta?: boolean;
   /** Styled smaller, at the far right of the menu bar. */
   minor?: boolean;
