@@ -32,6 +32,8 @@ Static site built with [Astro](https://astro.build). All content lives in
 plain files under `src/content/` and `src/data/` — no code changes needed to
 update people, sermons, events, or service times.
 
+The logo files and colours are described in [docs/brand.md](docs/brand.md).
+
 ## Run locally
 
 Requires Node 22.23.4+ (`nvm use` picks it up from `.nvmrc`).

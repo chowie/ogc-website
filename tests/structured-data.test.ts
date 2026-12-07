@@ -1,6 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { breadcrumbJsonLd, churchJsonLd, e164ish, eventJsonLd, serialize, websiteJsonLd } from '../src/lib/structured-data.ts';
+import { existsSync } from 'node:fs';
+import { LOGO_PATH, breadcrumbJsonLd, churchJsonLd, e164ish, eventJsonLd, serialize, websiteJsonLd } from '../src/lib/structured-data.ts';
 import { localIso } from '../src/lib/time.ts';
 import raw from '../src/data/site.json' with { type: 'json' };
 
@@ -26,7 +27,9 @@ test('the church node uses site.json, typed Church + Organization', () => {
     addressRegion: raw.address.state, postalCode: raw.address.zip, addressCountry: 'US',
   });
   assert.deepEqual(c.sameAs, raw.social.map((s) => s.url));
-  assert.ok(!('geo' in c) && !('logo' in c), 'geo and logo are not guessed');
+  assert.equal(c.logo, `${SITE}/brand/ogc-mark.png`);
+  assert.ok(existsSync(new URL(`../public${LOGO_PATH}`, import.meta.url)), 'the logo file exists');
+  assert.ok(!('geo' in c), 'geo is not guessed');
   assert.equal(websiteJsonLd(raw, SITE).url, `${SITE}/`);
 });
 

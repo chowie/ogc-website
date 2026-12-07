@@ -10,6 +10,19 @@ section into the new version.
 
 ## [Unreleased]
 
+### Changed
+
+- The church's new logo (the bell with a cross, in slate, plum and
+  terracotta) appears in the header and
+  footer, as the browser tab icon and as the home-screen icon on phones.
+- The site's accent colour changes from coral to a softer terracotta to
+  match the logo.
+
+### Added
+
+- Logo files for print and screen (full logo and bell, in colour, one-colour
+  slate and white) at `/brand/`; see docs/brand.md.
+
 ## [0.3.0] - 2026-11-19
 
 ### Added
