@@ -297,7 +297,7 @@ Scope: the whole site plus the asset files.
 - [x] JSON-LD `logo` on the Church node (the "no logo yet" note goes)
 - [x] README, CHANGELOG, screenshots re-shot
 - [x] `npm run verify`, PR, preview, code review: PR #32, merged 2026-12-07
-      (not released yet; goes live with the next `npm run release`)
+      and released in v0.4.0
 - Header: the lockup is 2.5rem tall on desktop, and the menu gaps shrank
   (1rem to 0.75rem; 1.5rem to 1rem before Give) so logo + menu + button fit
   the 72rem container (it overran by ~33px otherwise).
