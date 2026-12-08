@@ -307,8 +307,8 @@ Scope: the whole site plus the asset files.
   `ogc-logo-source/share/ogc-logo-P3-print-kit/`).
 - [x] /contact: the Send Message button overlapped the "Office Hours" heading
       (the copy's first `##` lost its top margin to `.prose h2:first-child`).
-      Fixed on `fix/contact-form-overlap`: `.prose + .prose > h2:first-child`
-      keeps the space. /plan-your-visit uses the same layout; no visible
+      Fixed on `fix/contact-form-overlap`: `.prose + .prose` gets a
+      section's top margin (PR #34). /plan-your-visit uses the same layout; no visible
       change there (the map's margin already made the gap).
 
 ## Review
