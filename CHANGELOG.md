@@ -10,6 +10,11 @@ section into the new version.
 
 ## [Unreleased]
 
+### Fixed
+
+- Contact: the Send Message button no longer runs into the "Office Hours"
+  heading below it.
+
 ## [0.4.0] - 2026-12-07
 
 ### Changed

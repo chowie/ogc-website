@@ -302,11 +302,14 @@ Scope: the whole site plus the asset files.
   the 72rem container (it overran by ~33px otherwise).
 - Generator scripts and all concept rounds backed up outside /tmp to
   `~/Documents/projects/voneida/ogc-logo-source/` (not in the repo).
-- Print kit for Aaron Lonsway (t-shirt tests): `ogc-logo-source/share/
-  ogc-logo-P3-print-kit.zip` (SVG + vector PDF + PNG, README with colours).
-  Chris sends it.
-- Found, not fixed (pre-existing on live): on /contact the Send Message
-  button overlaps the "Office Hours" heading below it. Separate PR.
+- Print kit for Aaron Lonsway (t-shirt tests): sent by Chris via Google
+  Drive on 2026-12-07; local zip deleted (unzipped copy in
+  `ogc-logo-source/share/ogc-logo-P3-print-kit/`).
+- [x] /contact: the Send Message button overlapped the "Office Hours" heading
+      (the copy's first `##` lost its top margin to `.prose h2:first-child`).
+      Fixed on `fix/contact-form-overlap`: `.prose + .prose > h2:first-child`
+      keeps the space. /plan-your-visit uses the same layout; no visible
+      change there (the map's margin already made the gap).
 
 ## Review
 ### Phase 1 (2026-10-28)
