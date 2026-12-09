@@ -309,7 +309,7 @@ Scope: the whole site plus the asset files.
 - [x] /contact: the Send Message button overlapped the "Office Hours" heading
       (the copy's first `##` lost its top margin to `.prose h2:first-child`).
       Fixed on `fix/contact-form-overlap`: `.prose + .prose` gets a
-      section's top margin (PR #34). /plan-your-visit uses the same layout; no visible
+      section's top margin (PR #34, merged 2026-12-09; not yet released). /plan-your-visit uses the same layout; no visible
       change there (the map's margin already made the gap).
 
 ## Review
@@ -329,9 +329,10 @@ overflow at 375px on any page. Lighthouse accessibility 100 on all six pages
 (mobile + desktop).
 
 ## Stopped Here
-2026-11-24: v0.3.0 (PRs up to #29) is live at
-https://ogc-website.netlify.app, still noindex. #30 and later merges publish
-nothing until the next release. The review system is set aside
+2026-12-09: v0.4.0 (PRs up to #32, the P3 logo) is live at
+https://ogc-website.netlify.app, still noindex. Merged since, waiting for
+the next release: #33 (task notes) and #34 (/contact spacing fix, under
+`[Unreleased]` in CHANGELOG.md). Nothing else is in flight. The review system is set aside
 (branch `feat/review-layer-integration`; see "Review system"); focus is on
 finishing the website, with reviews handled manually.
 Every change: branch → PR → Netlify preview + PR checks → Claude review →
