@@ -375,7 +375,7 @@ Pages:
       "Where things live" line; CHANGELOG not needed (site unchanged)
 - [x] Check: `cd guide && npx mint@latest broken-links`; `npm run verify`;
       read every Reviewers page as Andrew would
-- [ ] Hand Chris the exact Mintlify setup clicks (connect GitHub app, repo
+- [x] Hand Chris the exact Mintlify setup clicks (connect GitHub app, repo
       `chowie/ogc-website`, monorepo path `/guide`)
 
 Done 2026-12-09 (PR pending). Screenshots taken from the live demo
@@ -383,8 +383,15 @@ Done 2026-12-09 (PR pending). Screenshots taken from the live demo
 guide mentions the badge so reviewers aren't confused. `docs/screenshots/`
 re-shot too. Checked: `mint broken-links` clean; all 16 pages rendered in
 `mint dev` with no broken images or console errors.
-Left for Chris: connect Mintlify (setup clicks in the PR), then send Andrew
-the guide URL.
+Live 2026-12-09 at https://ogc-demo-guide.mintlify.app (Mintlify project
+`ogc-demo-guide`, repo `chowie/ogc-website`, branch `main`, subdirectory
+`/guide`; it rebuilds on every change to `main`). Setup lesson: Mintlify's
+onboarding only offers to create a new repo. Choose Web editor, then
+Settings → Git Settings → Manual setup → GitHub to pick the existing repo.
+Never use "Create repository" or "One-click clone". Polish (PR after #36):
+"Open the demo" button set to terracotta-ink (`colors.dark`, used for
+buttons in both modes); the Support card's text shortened.
+Left for Chris: send Andrew the guide URL.
 
 ## Review
 ### Phase 1 (2026-10-28)
@@ -405,8 +412,8 @@ overflow at 375px on any page. Lighthouse accessibility 100 on all six pages
 ## Stopped Here
 2026-12-09: v0.4.1 (PRs up to #35) is live at
 https://ogc-website.netlify.app, still noindex. In flight: the
-Mintlify reviewer guide in `guide/` (see "Reviewer guide"); once hosted,
-Chris sends it to Andrew Fulton for the pre-Wix review. The review system is set aside
+Mintlify reviewer guide is live at https://ogc-demo-guide.mintlify.app (see
+"Reviewer guide"); Chris sends it to Andrew Fulton for the pre-Wix review. The review system is set aside
 (branch `feat/review-layer-integration`; see "Review system"); focus is on
 finishing the website, with reviews handled manually.
 Every change: branch → PR → Netlify preview + PR checks → Claude review →
