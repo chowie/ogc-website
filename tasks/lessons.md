@@ -40,3 +40,10 @@ looking at the images again he wanted P3 (A1 with plum on the diagonal).
 Codes on a review sheet are easy to misread. **Rule:** when a visual choice
 is named only by its code, show that option's image in the reply ("This
 one?") before building on it.
+
+## Check the PR is still open before pushing review fixes (2026-12-09)
+Chris merged #37 while its code review was still running, and I pushed the
+review fixes to the merged branch, which CLAUDE.md forbids. **Rule:** before
+pushing fixes to a PR branch, run `gh pr view <N> --json state`. If it's
+merged, start a new branch from an updated `main`, cherry-pick the fixes,
+open a new PR, and reply on the old threads with a link to it.
