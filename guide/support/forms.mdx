@@ -1,0 +1,26 @@
+---
+title: "Forms"
+description: "Where the demo's form submissions go."
+icon: "envelope"
+---
+
+The demo has four forms, defined in `src/data/forms.ts`:
+
+| Form | Where it appears |
+|---|---|
+| `plan-visit` | Home, Plan Your Visit |
+| `connect` | Next Steps, Groups, Serve ("I'm interested in…") |
+| `prayer` | Contact |
+| `contact` | Contact |
+
+On the demo they submit to **Netlify Forms** (Netlify → **Forms**), with a
+honeypot field against spam, and land on `/thanks`. **Notifications aren't
+set up and nobody monitors them**, and every form says so.
+
+<Warning>
+  Someone may still send a real prayer request or message despite the
+  notice. Check Netlify → Forms now and then, and pass anything real to the
+  church office.
+</Warning>
+
+The move to Wix will decide how forms work on the final site.

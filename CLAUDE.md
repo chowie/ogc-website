@@ -49,6 +49,11 @@ Machine-specific setup (paths, logins) lives in `CLAUDE.local.md` (git-ignored).
 - `.github/workflows/`: `import-sermons` (twice a day; adds sermons through its
   own PR, which it merges), `daily-rebuild` (drops past events), `pr-checks`
   (Conventional Commits).
+- `guide/`: the Mintlify reviewer guide (Reviewers / Developers / Support).
+  Mintlify publishes every file in it, so keep internal notes in `docs/`.
+  When a reviewer-visible feature or demo label changes, update
+  `guide/reviewers/`. Preview with `npm run docs`; check with
+  `cd guide && npx mint@latest broken-links`.
 - `tasks/todo.md` (plan, decisions, "Stopped Here") and `tasks/lessons.md`
   (rules from past corrections): read both at session start.
 

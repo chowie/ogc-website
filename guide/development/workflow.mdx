@@ -1,0 +1,35 @@
+---
+title: "Change workflow"
+description: "How a change goes from a branch to the live demo."
+icon: "code-pull-request"
+---
+
+Full details: [Contributing](https://github.com/chowie/ogc-website/blob/main/README.md#contributing) in the README.
+
+<Steps>
+  <Step title="Branch">
+    Never commit to `main`. `git switch main && git pull && git switch -c fix/short-name`
+  </Step>
+  <Step title="Commit">
+    [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/):
+    `type(scope): description`. Use `content` for site content. The hook
+    checks every message.
+  </Step>
+  <Step title="Verify and push">
+    `npm run verify`, then push and open a PR with `gh pr create`. Add a
+    line to `CHANGELOG.md` under `## [Unreleased]` for visible changes.
+  </Step>
+  <Step title="Checks and preview">
+    Each PR gets a deploy preview at
+    `https://deploy-preview-<PR#>--ogc-website.netlify.app` (which also runs
+    the tests) and a Conventional Commits check.
+  </Step>
+  <Step title="Review">
+    A Claude code review posts findings as PR comments. Fix or answer each,
+    and resolve the threads.
+  </Step>
+  <Step title="Merge, then release">
+    Chris merges. **Merging doesn't change the demo**: it updates when Chris
+    cuts a release. See [Releases](/support/releases).
+  </Step>
+</Steps>

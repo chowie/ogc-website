@@ -26,6 +26,15 @@ until go-live)
   form (Netlify Forms, honeypot spam filter).
 - Lighthouse accessibility 100 on every page; mobile-first layout.
 
+## Reviewer guide
+
+`guide/` is a [Mintlify](https://mintlify.com) docs site for the people
+reviewing the demo (Reviewers tab), plus short Developers and Support tabs
+that point back to this README. Preview it with `npm run docs`; check links
+with `cd guide && npx mint@latest broken-links`. A new page must also be
+listed under `navigation` in `guide/docs.json`. It is kept separate from
+`docs/` (internal notes) because Mintlify publishes every file in its folder.
+
 ## About the code
 
 Static site built with [Astro](https://astro.build). All content lives in

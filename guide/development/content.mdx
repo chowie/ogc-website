@@ -1,0 +1,56 @@
+---
+title: "Editing content"
+description: "Content files, and how sections get their demo labels."
+icon: "pen"
+---
+
+Step-by-step instructions for adding a team member, sermon or event are in
+the README under [Editing content](https://github.com/chowie/ogc-website/blob/main/README.md#editing-content). This page
+covers what's particular to the demo.
+
+## Sections and their ids
+
+Each `##` heading in a page file is a section. Its id comes from the heading
+(`## New to the Area?` → `#new-to-the-area`), and the menu links to it.
+Renaming a heading changes the id, so update `src/data/nav.ts` too;
+`npm run verify` fails on a broken link or anchor.
+
+## Status labels
+
+Every page's frontmatter says how final its copy is. `origin` is the page
+default; `sections` overrides it per section, keyed by heading id:
+
+```yaml
+origin:
+  status: rewritten          # real | rewritten | placeholder
+  from: https://www.oneidagospel.org/give
+  on: 2026-11-12             # required unless real
+  note: Reworded; facts unchanged.
+sections:
+  faq:
+    status: placeholder
+    from: Website Outline (Notion)
+    on: 2026-11-12
+    note: Questions from the outline's FAQ row; answers made up.
+needs:
+  - "FAQ answers"
+```
+
+| `status` | Badge on the demo | Source note reads |
+|---|---|---|
+| `real` | none | "Verbatim from …, taken …" (or "From …" with no date) |
+| `rewritten` | **Draft copy** | "Rewritten from …, taken …" plus the note |
+| `placeholder` | **Placeholder** | "Generated …, based on …" plus the note |
+
+`needs:` feeds the **Still needed** column on `/content-status`. The labels
+come from `src/lib/section-status.mjs` (Markdown) and
+`src/components/SectionMeta.astro` (sections in `.astro` pages).
+
+When a reviewer approves Draft copy, change its `status` to `real`. When real
+content replaces a placeholder, update the copy and its `origin`.
+
+## Photos
+
+Put photos in `src/assets/photos/` and reference them from Markdown with
+alt text. The build resizes them. **No photos that show children** until the
+church has a written photo consent policy.

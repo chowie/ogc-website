@@ -1,0 +1,43 @@
+---
+title: "Troubleshooting"
+description: "Common problems and where to look."
+icon: "wrench"
+---
+
+<AccordionGroup>
+  <Accordion title="I merged a change and the demo didn't change">
+    Expected: the demo is the newest release tag, not `main`. Cut a release
+    ([Releases](/support/releases)).
+  </Accordion>
+  <Accordion title="The build fails naming a content file">
+    A content file broke the schema in `src/content.config.ts` (missing
+    field, short bio over 400 characters, bad date, a time in `until:`). The
+    error names the file and field.
+  </Accordion>
+  <Accordion title="npm run verify fails on a link or anchor">
+    `scripts/check-links.mjs` found a link to a page or heading that doesn't
+    exist. Usually a renamed heading: update `src/data/nav.ts` or the link.
+  </Accordion>
+  <Accordion title="A past event is still listed">
+    Events drop off at build time. The daily-rebuild Action posts to a Netlify
+    build hook every morning; check it ran (GitHub → Actions → Daily rebuild)
+    and that the `NETLIFY_BUILD_HOOK` secret is set.
+  </Accordion>
+  <Accordion title="A new sermon hasn't appeared">
+    Check GitHub → Actions → Import sermons, then whether a release has
+    happened since. See [Sermon import](/support/sermon-import).
+  </Accordion>
+  <Accordion title="The commit-msg hook rejects my message">
+    Use `type(scope): description` with a type from `TYPES` in
+    `scripts/check-commit-msg.mjs`. Test with
+    `node scripts/check-commit-msg.mjs --message "…"`.
+  </Accordion>
+  <Accordion title="A reviewer sees an old version">
+    Browsers cache pages; ask them to refresh. Then check Netlify → Deploys
+    that the newest tag's build published.
+  </Accordion>
+  <Accordion title="The guide (this site) has a broken link">
+    `cd guide && npx mint@latest broken-links`. Every page must also be
+    listed under `navigation` in `guide/docs.json`.
+  </Accordion>
+</AccordionGroup>

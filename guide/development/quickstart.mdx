@@ -1,0 +1,58 @@
+---
+title: "Quickstart"
+description: "Run the demo site on your own computer."
+icon: "rocket"
+---
+
+The demo is a static site built with [Astro](https://astro.build): Markdown
+content files plus a few page templates, built into plain HTML. The
+[README](https://github.com/chowie/ogc-website/blob/main/README.md) is the source of truth for commands and content
+editing; these pages are a map to it.
+
+<Note>
+  This is the code for the **demo**. The final church website will be built
+  on Wix, so nothing here is deployed to oneidagospel.org.
+</Note>
+
+## Requirements
+
+- **Node 22.23.4 or later** (`.nvmrc` pins it; `nvm use` picks it up)
+- **git** and the [GitHub CLI](https://cli.github.com/) (`gh`) for pull requests
+
+## Set up
+
+```bash
+git clone https://github.com/chowie/ogc-website.git
+cd ogc-website
+git config include.path ../.gitconfig   # once per clone: commit email + hooks
+npm install
+npm run dev                             # http://localhost:4321
+```
+
+The `git config` line turns on the repo's settings: commits use the GitHub
+no-reply address, and a `commit-msg` hook checks
+[Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/).
+
+No `.env` file is needed.
+
+## Commands
+
+| Command | What it does |
+|---|---|
+| `npm run dev` | Local server with live reload |
+| `npm test` | Unit tests (`node --test tests/*.test.ts`) |
+| `npm run build` | Type check and build to `dist/` |
+| `npm run verify` | Tests, build and link check. **Run before every push** |
+| `npm run sermons:import` | Pull new sermons from YouTube by hand |
+| `npm run docs` | Preview this guide locally (Mintlify) |
+
+## Next
+
+<CardGroup cols={2}>
+  <Card title="Project structure" icon="folder-tree" href="/development/project-structure">
+    Where pages, content and settings live.
+  </Card>
+  <Card title="Editing content" icon="pen" href="/development/content">
+    Content files and the demo's status labels.
+  </Card>
+</CardGroup>
