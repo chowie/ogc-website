@@ -378,7 +378,7 @@ Pages:
 - [x] Hand Chris the exact Mintlify setup clicks (connect GitHub app, repo
       `chowie/ogc-website`, monorepo path `/guide`)
 
-Done 2026-12-09 (PR pending). Screenshots taken from the live demo
+Done 2026-12-09 (PR #36). Screenshots taken from the live demo
 (v0.4.1) with Netlify's free-plan "Powered by Netlify" badge hidden; the
 guide mentions the badge so reviewers aren't confused. `docs/screenshots/`
 re-shot too. Checked: `mint broken-links` clean; all 16 pages rendered in
@@ -411,9 +411,10 @@ overflow at 375px on any page. Lighthouse accessibility 100 on all six pages
 
 ## Stopped Here
 2026-12-09: v0.4.1 (PRs up to #35) is live at
-https://ogc-website.netlify.app, still noindex. In flight: the
+https://ogc-website.netlify.app, still noindex. The
 Mintlify reviewer guide is live at https://ogc-demo-guide.mintlify.app (see
-"Reviewer guide"); Chris sends it to Andrew Fulton for the pre-Wix review. The review system is set aside
+"Reviewer guide"). Next step: Chris sends it to Andrew Fulton for the
+pre-Wix review. Nothing else is in flight. The review system is set aside
 (branch `feat/review-layer-integration`; see "Review system"); focus is on
 finishing the website, with reviews handled manually.
 Every change: branch → PR → Netlify preview + PR checks → Claude review →
