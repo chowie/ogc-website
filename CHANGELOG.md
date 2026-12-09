@@ -10,6 +10,8 @@ section into the new version.
 
 ## [Unreleased]
 
+## [0.4.1] - 2026-12-09
+
 ### Fixed
 
 - Contact: the Send Message button no longer runs into the "Office Hours"
@@ -129,7 +131,8 @@ section into the new version.
 - Release tooling: `npm run release`, and production deploys that build the
   newest release tag instead of `main`'s latest commit.
 
-[unreleased]: https://github.com/chowie/ogc-website/compare/v0.4.0...HEAD
+[unreleased]: https://github.com/chowie/ogc-website/compare/v0.4.1...HEAD
+[0.4.1]: https://github.com/chowie/ogc-website/compare/v0.4.0...v0.4.1
 [0.4.0]: https://github.com/chowie/ogc-website/compare/v0.3.0...v0.4.0
 [0.3.0]: https://github.com/chowie/ogc-website/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/chowie/ogc-website/compare/v0.1.0...v0.2.0
