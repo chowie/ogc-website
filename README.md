@@ -28,9 +28,13 @@ until go-live)
 
 ## Reviewer guide
 
+**Live guide:** https://ogc-demo-guide.mintlify.app
+
 `guide/` is a [Mintlify](https://mintlify.com) docs site for the people
 reviewing the demo (Reviewers tab), plus short Developers and Support tabs
-that point back to this README. Preview it with `npm run docs`; check links
+that point back to this README. Mintlify rebuilds it whenever `main`
+changes (no release needed); its Mintlify project `ogc-demo-guide` reads
+the `/guide` subdirectory of this repo. Preview it with `npm run docs`; check links
 with `cd guide && npx mint@latest broken-links`. A new page must also be
 listed under `navigation` in `guide/docs.json`. It is kept separate from
 `docs/` (internal notes) because Mintlify publishes every file in its folder.
