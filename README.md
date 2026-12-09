@@ -317,7 +317,8 @@ version and CHANGELOG without changing anything.
 **Roll back:** in Netlify → Project configuration → Environment variables,
 set `RELEASE_TAG` to an older tag (e.g. `v0.1.0`) and trigger a deploy.
 Delete the variable to return to the newest release. (Netlify's Deploys page
-can also re-publish an earlier deploy instantly.)
+can also re-publish an earlier deploy instantly, but only until the next
+build: the daily rebuild or a push to `main` builds the newest tag again.)
 
 ### Search engines
 

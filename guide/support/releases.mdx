@@ -10,7 +10,9 @@ Full details: [Deploy](https://github.com/chowie/ogc-website/blob/main/README.md
 
 ## Cut a release
 
-Only Chris releases. From a clean, up-to-date `main`:
+Only Chris releases. First make sure `CHANGELOG.md` has notes under
+`## [Unreleased]` (the script stops if it's empty). Then, from a clean,
+up-to-date `main`:
 
 ```bash
 npm run release -- patch          # or minor, major, or an exact version
@@ -34,8 +36,14 @@ Versions stay `0.y.z` while this is a demo.
 
 In Netlify → **Project configuration → Environment variables**, set
 `RELEASE_TAG` to an older tag (for example `v0.4.0`) and trigger a deploy.
-Delete the variable to go back to the newest tag. Netlify's **Deploys** page
-can also re-publish an earlier deploy instantly.
+Delete the variable to go back to the newest tag.
+
+<Warning>
+  Netlify's **Deploys** page can re-publish an earlier deploy instantly, but
+  only until the next build: the daily rebuild (every morning) or any push to
+  `main` builds the newest tag again. Use it for a quick fix, then set
+  `RELEASE_TAG` for a rollback that lasts.
+</Warning>
 
 ## Letting reviewers know
 

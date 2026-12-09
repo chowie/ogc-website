@@ -335,7 +335,8 @@ Wording rules:
 
 Pages:
 - [x] `guide/docs.json`: name, OGC palette (slate/plum/terracotta), P3
-      favicon and logo, three tabs, GitHub link only on Developers/Support
+      favicon and logo, three tabs, GitHub link in the footer (Mintlify's
+      footer is site-wide, so it shows on every tab)
 - [x] `index.mdx` (home): what the demo is and isn't, the Wix move, a short
       summary of design choices, features, how to use it and the demo labels,
       each linking to its page; "Pick your path" cards; a `<Warning>` that
@@ -366,11 +367,11 @@ Pages:
 - Support tab:
   - [x] `support/releases.mdx` (tags, rollback with `RELEASE_TAG`),
         `support/sermon-import.mdx`, `support/forms.mdx` (where submissions
-        go on the demo), `support/go-live-switch.mdx` (`PUBLIC_ALLOW_INDEXING`),
+        go on the demo), `support/demo-switch.mdx` (`PUBLIC_ALLOW_INDEXING`),
         `support/troubleshooting.mdx`
 - [x] Screenshots: re-shoot `docs/screenshots/` (they predate P3) and add
       label close-ups into `guide/images/`
-- [x] `npm run docs` script; README "Documentation" pointer; CLAUDE.md
+- [x] `npm run docs` script; README "Reviewer guide" pointer; CLAUDE.md
       "Where things live" line; CHANGELOG not needed (site unchanged)
 - [x] Check: `cd guide && npx mint@latest broken-links`; `npm run verify`;
       read every Reviewers page as Andrew would
