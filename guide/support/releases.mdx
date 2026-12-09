@@ -1,0 +1,51 @@
+---
+title: "Releases and rollback"
+description: "How the live demo is updated, and how to undo a bad release."
+icon: "tag"
+---
+
+**The live demo is always the newest release tag** (`vX.Y.Z`), not the
+latest commit on `main`. Merged work waits on `main` until a release.
+Full details: [Deploy](https://github.com/chowie/ogc-website/blob/main/README.md#deploy) in the README.
+
+## Cut a release
+
+Only Chris releases. First make sure `CHANGELOG.md` has notes under
+`## [Unreleased]` (the script stops if it's empty). Then, from a clean,
+up-to-date `main`:
+
+```bash
+npm run release -- patch          # or minor, major, or an exact version
+npm run release -- patch --dry-run   # preview only
+```
+
+The script runs `npm run verify`, bumps `package.json`, turns
+`## [Unreleased]` in `CHANGELOG.md` into the new version, commits
+`release: vX.Y.Z`, tags it and pushes. The demo's host then builds the new
+tag (`scripts/build-release.sh`).
+
+| Bump | When |
+|---|---|
+| **patch** | Fixes, copy and style tweaks, new sermons or events |
+| **minor** | A new page or feature, or a new optional content field |
+| **major** | Content files need edits to keep building, or a URL goes away without a redirect |
+
+Versions stay `0.y.z` while this is a demo.
+
+## Roll back
+
+In Netlify → **Project configuration → Environment variables**, set
+`RELEASE_TAG` to an older tag (for example `v0.4.0`) and trigger a deploy.
+Delete the variable to go back to the newest tag.
+
+<Warning>
+  Netlify's **Deploys** page can re-publish an earlier deploy instantly, but
+  only until the next build: the daily rebuild (every morning) or any push to
+  `main` builds the newest tag again. Use it for a quick fix, then set
+  `RELEASE_TAG` for a rollback that lasts.
+</Warning>
+
+## Letting reviewers know
+
+After a release that answers reviewer feedback, tell reviewers what changed.
+The new section of `CHANGELOG.md` is a ready-made list.

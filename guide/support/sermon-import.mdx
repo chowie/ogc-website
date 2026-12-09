@@ -1,0 +1,40 @@
+---
+title: "Sermon import"
+description: "How new YouTube sermons reach the demo."
+icon: "video"
+---
+
+A GitHub Action (`.github/workflows/import-sermons.yml`) checks the church's
+YouTube channel **twice a day** (8 a.m. and 6 p.m. Eastern). For new videos
+it writes one file each in `src/content/sermons/`, runs `npm run verify`,
+opens a PR and merges it itself. The sermons go live with the **next
+release**.
+
+It reads the speaker, passage and date from these lines in the video
+description:
+
+```text
+🎙 Speaker: …
+📖 Scripture: …
+🗓 …
+```
+
+Videos already imported are skipped, so hand edits to those files stick.
+
+## Run it now
+
+GitHub → **Actions → Import sermons → Run workflow**, or locally:
+
+```bash
+npm run sermons:import    # then commit on a branch and open a PR
+```
+
+## If it fails
+
+- **A sermon is missing its speaker or passage**: the description lines
+  above were missing or misspelled. Fix the file in `src/content/sermons/`
+  by hand, on a branch.
+- **Runs stop with an error about an open PR**: an earlier import PR didn't
+  merge. Merge or close it; later runs resume.
+- The import's PRs don't trigger the PR-checks workflow (a GitHub limitation
+  for PRs opened by Actions), which is why status checks aren't required.

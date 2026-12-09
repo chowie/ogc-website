@@ -1,0 +1,88 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "OGC Website Demo Guide",
+  "description": "How to review the demo of Oneida Gospel Church's proposed new website, and how the demo is built and run.",
+  "colors": {
+    "primary": "#3f4359",
+    "light": "#f0957a",
+    "dark": "#3f4359"
+  },
+  "favicon": "/favicon.svg",
+  "logo": {
+    "light": "/logo/light.svg",
+    "dark": "/logo/dark.svg"
+  },
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Reviewers",
+        "groups": [
+          {
+            "group": "Start here",
+            "pages": [
+              "index",
+              "reviewers/how-to-review"
+            ]
+          },
+          {
+            "group": "About the demo",
+            "pages": [
+              "reviewers/demo-labels",
+              "reviewers/features",
+              "reviewers/can-and-cant",
+              "reviewers/design",
+              "reviewers/faq"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Developers",
+        "groups": [
+          {
+            "group": "Getting started",
+            "pages": [
+              "development/quickstart",
+              "development/project-structure",
+              "development/content",
+              "development/workflow"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Support",
+        "groups": [
+          {
+            "group": "Runbook",
+            "pages": [
+              "support/releases",
+              "support/sermon-import",
+              "support/forms",
+              "support/demo-switch",
+              "support/troubleshooting"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "navbar": {
+    "primary": {
+      "type": "button",
+      "label": "Open the demo",
+      "href": "https://ogc-website.netlify.app"
+    }
+  },
+  "footer": {
+    "socials": {
+      "github": "https://github.com/chowie/ogc-website"
+    }
+  },
+  "seo": {
+    "metatags": {
+      "robots": "noindex, nofollow"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+---
+title: "The demo switch"
+description: "PUBLIC_ALLOW_INDEXING: what keeps the demo hidden and labeled."
+icon: "toggle-on"
+---
+
+One environment variable controls everything demo-specific.
+`src/lib/site.ts` exports `allowIndexing` (and `isDemo`, its opposite).
+
+| | Unset (the demo, now) | `PUBLIC_ALLOW_INDEXING=true` |
+|---|---|---|
+| Search engines | `X-Robots-Tag: noindex` header and `noindex` meta on every page | Indexable; robots.txt lists the sitemap |
+| Demo banner, badges, Source notes | Shown | Gone |
+| Form notices, footer policy line | Shown | Gone |
+| `/content-status` | Built | Not built |
+| Placeholders | Labeled | **Build warns** for each one left |
+
+robots.txt allows crawling on purpose: a crawler blocked by robots.txt never
+sees the noindex.
+
+<Warning>
+  **Leave it unset.** The final site is planned for Wix, so this switch
+  shouldn't be turned on unless that plan changes. If it is: placeholders
+  would go live looking real, and someone must be receiving form submissions
+  first. See [Search engines](https://github.com/chowie/ogc-website/blob/main/README.md#search-engines) in the README.
+</Warning>

@@ -1,0 +1,28 @@
+---
+title: "Project structure"
+description: "Where pages, content, settings and scripts live."
+icon: "folder-tree"
+---
+
+| Path | What's there |
+|---|---|
+| `src/content/pages/**/*.md` | Page copy, one file per page (`about/beliefs.md` → `/about/beliefs`) |
+| `src/content/team/`, `sermons/`, `events/` | One Markdown file per person, sermon or event |
+| `src/content.config.ts` | The schema every content file is checked against |
+| `src/data/site.json` | Service times, address, phone, social links, welcome line |
+| `src/data/nav.ts` | The menu (header, footer and section links) |
+| `src/data/forms.ts` | Form fields and button text |
+| `src/pages/` | Page templates; `[...slug].astro` renders any page without its own template |
+| `src/layouts/Base.astro` | Header, footer, demo banner, meta tags |
+| `src/lib/` | Helpers: content queries, weekly-event time math, section labels, structured data |
+| `src/styles/global.css` | All styles, with color and spacing tokens |
+| `public/brand/` | Logo files |
+| `public/_redirects` | Redirects from old Wix and demo addresses |
+| `scripts/` | Sermon import, release, link check, commit-message check |
+| `.github/workflows/` | Sermon import, daily rebuild, PR checks |
+| `tests/` | Unit tests |
+| `docs/` | Internal notes (brand, redirects, SEO, blog audit) |
+| `guide/` | This guide (Mintlify) |
+| `tasks/` | Plan (`todo.md`) and lessons (`lessons.md`) |
+
+A bad content file fails the build with a message naming the file and field.
