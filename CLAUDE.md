@@ -60,7 +60,9 @@ Machine-specific setup (paths, logins) lives in `CLAUDE.local.md` (git-ignored).
 ## How deploys work
 
 - **Production = newest `vX.Y.Z` tag**, not `main`. Merging to `main` changes
-  nothing live; `npm run release` does.
+  nothing live on the demo; `npm run release` does. **Exception: `guide/`.**
+  Mintlify publishes it to https://ogc-demo-guide.mintlify.app as soon as it
+  reaches `main`, with no release, so guide edits are public on merge.
 - **Deploy previews** (one per PR) build the PR's commit with `npm run verify`.
   This is the only place CI runs the tests. Netlify adds a "Deploy Preview
   ready!" status and a comment with the URL:
